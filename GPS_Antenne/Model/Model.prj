@@ -1,0 +1,21 @@
+[Version]
+2
+[ProjectVersion]
+'# MWS Version: Version 2019.0 - Sep 20 2018 - ACIS 28.0.2 -
+[Author]
+win11
+[Mesh Cells]
+76,648
+[Mesh Type]
+Hexahedral
+[Last Problem Type]
+High Frequency
+[Last Solver Type]
+HF Time Domain
+[Last Solver Type Abb]
+t
+[Results]
+Port Modes
+[Modeler Unique ID]
+5:gps_antenne.cst?fc236b59284d913174747acc0792add3?12972:numberofparameters=0:port=1>mode=1>zre=0>zim=0
+[Comment]

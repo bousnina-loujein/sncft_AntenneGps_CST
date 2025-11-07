@@ -1,0 +1,50 @@
+{
+    "parameters": [
+        {
+            "expr": "58",
+            "name": "Wp",
+            "value": "58"
+        },
+        {
+            "expr": "44.52",
+            "name": "Lp",
+            "value": "44.52"
+        },
+        {
+            "expr": "0.035",
+            "name": "hc",
+            "value": "0.035"
+        },
+        {
+            "expr": "1.6",
+            "name": "hs",
+            "value": "1.6"
+        },
+        {
+            "expr": "8",
+            "name": "Ll",
+            "value": "8"
+        },
+        {
+            "expr": "1.2",
+            "name": "Wl",
+            "value": "1.2"
+        },
+        {
+            "expr": "4.82",
+            "name": "k",
+            "value": "4.82"
+        },
+        {
+            "expr": "2",
+            "name": "x",
+            "value": "2"
+        },
+        {
+            "expr": "1.5",
+            "name": "y",
+            "value": "1.5"
+        }
+    ],
+    "version": 1
+}

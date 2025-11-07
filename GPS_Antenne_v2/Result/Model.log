@@ -1,0 +1,208 @@
+15/Oct/2025 17:09:56  Build version: 2019.0 Release from 2018-09-20 (change 633648)
+
+15/Oct/2025 17:09:56  Starting adaptive port meshing.
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:09:56  Mode calculation for port 1:
+                      
+                      ------------------------------------------------------------------------------
+
+                      ------------------------------------------------------------------------------
+
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:09:57  Using generalized port mode solver.
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:09:58  Port mode solver: Detected dispersive material(s) at port 1. 
+                      Using a constant approximation of dispersive material(s) at 1.575 GHz and neglecting loss terms.  More...
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:09:58    ------------------------------- F-Calc 1.58 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      QTEM        189           2.52e-008     50.1          ---
+                        ----------------------------------------------------------------------------
+                      
+15/Oct/2025 17:09:59  Pass 1 successfully completed. 
+
+                      ------------------------------------------------------------------------------
+
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:03    ------------------------------- F-Calc 1.58 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      QTEM        196           1.76e-008     50            ---
+                        ----------------------------------------------------------------------------
+                      
+15/Oct/2025 17:10:04  Pass 2 successfully completed. Delta (Line Imp.): 0.16%
+
+                      ------------------------------------------------------------------------------
+
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:09    ------------------------------- F-Calc 1.58 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      QTEM        252           3.33e-008     50.1          ---
+                        ----------------------------------------------------------------------------
+                      
+15/Oct/2025 17:10:11  Pass 3 successfully completed. Delta (Line Imp.): 0.14%
+15/Oct/2025 17:10:11  Adaptive port meshing finished. 
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:12  The following farfield monitor(s) have been adjusted to model box [-34.3632,
+                      34.3632, -33.5044, 30.8232, -0.558604, 2.7296].
+                        farfield (f=1.575)
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:12  
+                      Solver started at: 05:10 PM Wednesday, 15. October 2025 (Afr. centrale Ouest)
+                      
+                        Module:  Time Domain: S-Parameter (Win 64)
+                        Version: 2019.0 Release from 2018-09-20 (change 633648)
+                      
+
+                      ------------------------------------------------------------------------------
+
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:12  ======================================================================
+                       Solver cycle: 1
+                      ======================================================================
+                      
+                      Stimulation at port 1 (mode 1) 
+                      
+                      
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:12  Units settings: 
+                      
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:35  Mesh statistics:
+                      
+                         Hexahedral mesh type: PBA [Version: default]
+                      
+                         Parallelization type: domain decomposition
+                            Number of parallel working threads: 2
+                            Number of calculation domains used: 2
+                      
+                         Used point accuracy enhancement value: 75.00%.
+                         Used point accuracy enhancement value: 72.00%.
+                         PBA fill limit: 99.00% (inverse)
+                         Used point accuracy enhancement value: 73.00%.
+                         Used point accuracy enhancement value: 70.00%.
+
+15/Oct/2025 17:10:36  Using generalized port mode solver.
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:37  Port mode solver: Detected dispersive material(s) at port 1. 
+                      Using a constant approximation of dispersive material(s) at 1.575 GHz and neglecting loss terms.  More...
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:37  Boundary conditions: 
+                      
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+                      
+                        Xmin: expanded open, 4 Layer, depth 44.7956 mm
+                        Xmax: expanded open, 4 Layer, depth 44.7956 mm
+                      
+                        Ymin: expanded open, 4 Layer, depth 39.3596 mm
+                        Ymax: expanded open, 4 Layer, depth 44.7956 mm
+                      
+                        Zmin: expanded open, 4 Layer, depth 36.3802 mm
+                        Zmax: expanded open, 4 Layer, depth 37.9326 mm
+                      
+                        PML-Type: Convolution PML
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:37  Frequency settings: 
+                      
+                        Fmin:         1.375
+                        Fmax:         1.775
+                        Nfsteps(lin): 1001
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:10:37  Waveguide boundaries:
+                      
+15/Oct/2025 17:10:37  Port: 1
+                      
+15/Oct/2025 17:10:37    ------------------------------- F-Calc 1.58 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      QTEM        189           2.51e-008     50.1          ---
+                        ----------------------------------------------------------------------------
+                      
+15/Oct/2025 17:10:38  Field update statistics:
+                      
+                        Number of components in total: 	475205
+                        Number of TST elements:		177
+                        Number of lossy metal components:	9278
+                        Number of disp. elements:		13566
+                      
+                      Subcycling state:      Automatically deactivated
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:11:17  
+                      --------------------------------------------------------------------------------
+15/Oct/2025 17:11:17  Steady state energy criterion met, solver finished successfully.
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:11:17  Frequency domain results normalized to default signal.
+                      
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:11:17  
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (kB)         Free physical memory (kB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        CAD preparation     24808                         15279864     15279864     
+                        Matrices calc.      123437                        15279296     15138671     
+                        Solver run total    75992                         15304680     14741644     
+                        ----------------------------------------------------------------------------
+                      
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+                      
+                        Hardware:
+                           Computer name:                 	DESKTOP-TMQADRG 
+                      
+                           Number of CPU threads:               12
+                           Hardware info:                  	Hardware Accelerator Device not activated
+                      
+                        Number of mesh cells:             	76176
+                        Excitation duration:              	1.77727437e+001 ns 
+                        Calculation time for excitation:  	32 	s
+                        Number of calculated pulse widths:	1.37784 
+                        Steady state accuracy limit:      	-40	dB 
+                        Simulated number of time steps:   	25152 
+                        Maximum number of time steps:     	365094 
+                        Time step width:
+                           without subcycles:             	9.73597672e-004 ns
+                           used:                          	9.73597672e-004 ns
+                      
+                        CAD preparation time:             	0      	s
+                        Matrix calculation time:          	22 	s
+                        Solver setup time:                	4 	s
+                        Solver loop time:                 	36 	s
+                        Solver post processing time:      	1 	s
+                                                          	------------
+                        Total solver time:                	63 	s  ( = 0 h, 1 m, 3 s )
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:11:18  
+                        Adaptive port meshing time:          	16     	s
+                        Total solver time (all cycles):      	63     	s  ( = 0 h, 1 m, 3 s )
+                        solver initialization and clean-up:  	2      	s
+                                                             	------------
+                        Total simulation time:               	81     	s  ( = 0 h, 1 m, 21 s )
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:11:18  Solver finished at: 05:11 PM Wednesday, 15. October 2025
+                      
+                      
+                      
+                      ------------------------------------------------------------------------------
+15/Oct/2025 17:11:20  Creating parametric 1D results for Run ID 1
+                      
+                      ------------------------------------------------------------------------------
